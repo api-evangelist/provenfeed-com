@@ -1,0 +1,29 @@
+aid: provenfeed-com
+name: provenfeed
+description: 'provenfeed is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/provenfeed-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://provenfeed.com/
+- type: Documentation
+  url: https://provenfeed.com/api/
+x-submission-notes: OWNER SUBMISSION. Sourced facts on UK businesses joined from official registers (Companies
+  House, CQC, vehicle operator licences, ownership). https://provenfeed.com/api/v1/openapi.json; MCP https://provenfeed.com/mcp;
+  pricing https://provenfeed.com/pricing/ (100 calls a day free).
+x-submission-probe: 'probed 2026-12-30: OpenAPI 3.1.0, 13 paths; MCP initialize 200'
